@@ -1,4 +1,4 @@
-JavaScript Live Search on Products or Courses (real-time search)
+# JavaScript Live Search on Products or Courses (real-time search)
 
 This is a simple JavaScript project that allows users to **live search** through a list of courses using the `filter()` method. It demonstrates basic DOM manipulation and real-time input filtering.
 
@@ -40,6 +40,7 @@ Just clone the repo, and open `index.html` in your browser:
 git clone https://github.com/sajjad7181/live-search-in-javascript-realtime.git
 cd search-products-js
 open index.html
----
-👨‍💻 Author
+```
+
+### 👨‍💻 Author
 Made with ❤️ by [Sajjad Hosseinzadeh](https://github.com/sajjad7181)
